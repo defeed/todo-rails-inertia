@@ -1,0 +1,11 @@
+inbox_urgent:
+  todo_id: <%= ActiveRecord::FixtureSet.identify(:inbox_todo) %>
+  tag_id: <%= ActiveRecord::FixtureSet.identify(:urgent) %>
+
+work_feature:
+  todo_id: <%= ActiveRecord::FixtureSet.identify(:work_todo) %>
+  tag_id: <%= ActiveRecord::FixtureSet.identify(:feature) %>
+
+work_urgent:
+  todo_id: <%= ActiveRecord::FixtureSet.identify(:work_todo) %>
+  tag_id: <%= ActiveRecord::FixtureSet.identify(:urgent) %>
