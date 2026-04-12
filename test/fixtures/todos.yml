@@ -1,0 +1,52 @@
+inbox_todo:
+  title: Buy groceries
+  priority: 0
+  position: 1
+  completed: false
+  archived: false
+
+work_todo:
+  title: Finish report
+  project: work
+  priority: 2
+  position: 2
+  completed: false
+  archived: false
+
+completed_todo:
+  title: Read book
+  priority: 0
+  position: 3
+  completed: true
+  archived: false
+
+archived_todo:
+  title: Old task
+  priority: 1
+  position: 4
+  completed: false
+  archived: true
+
+overdue_todo:
+  title: Pay bills
+  deadline: <%= 2.days.ago.to_date %>
+  priority: 3
+  position: 5
+  completed: false
+  archived: false
+
+today_todo:
+  title: Call dentist
+  deadline: <%= Date.current %>
+  priority: 1
+  position: 6
+  completed: false
+  archived: false
+
+upcoming_todo:
+  title: Plan trip
+  deadline: <%= 3.days.from_now.to_date %>
+  priority: 0
+  position: 7
+  completed: false
+  archived: false

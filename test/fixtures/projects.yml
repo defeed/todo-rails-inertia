@@ -1,0 +1,9 @@
+work:
+  name: Work
+  color: "#6366f1"
+  position: 1
+
+personal:
+  name: Personal
+  color: "#10b981"
+  position: 2
